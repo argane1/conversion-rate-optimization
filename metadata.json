@@ -1,0 +1,6 @@
+{
+  "name": "Customer Pain Radar",
+  "description": "An AI customer intelligence platform for e-commerce companies to discover customer pain points from reviews, support tickets, and emails with GDPR compliance and premium SaaS analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
